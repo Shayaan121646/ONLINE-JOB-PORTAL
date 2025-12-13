@@ -1,3 +1,14 @@
-Manifest-Version: 1.0
-Class-Path: 
+Manifest-VManifest-Version: 1.0
+Created-By: Job Portal Application
+Implementation-Title: Job Portal
+Implementation-Version: 1.0.0
+Implementation-Vendor: NIIT
+Specification-Title: Job Portal Application
+Specification-Version: 1.0
+Specification-Vendor: NIIT
+Bundle-Name: Job Portal
+Bundle-Version: 1.0.0
+Bundle-Vendor: NIIT
+X-Compile-Target-JDK: 1.8
+
 
